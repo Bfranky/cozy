@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  background: #0f172a;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+.btn {
+  @apply px-6 py-3 rounded-xl font-semibold transition;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-purple-700;
+}
+
+.btn-blue {
+  @apply bg-secondary hover:bg-blue-600;
+}
+
+.btn-gold {
+  @apply bg-gold text-black hover:opacity-90;
+}
